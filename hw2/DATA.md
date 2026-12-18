@@ -6,7 +6,7 @@
 Используется датасет Дзена (zen_dataset.tar.gz) из материалов курса (ссылка битая,
 но всем пофиг).
 
-.gitignore не добавлял, так как грузил через github
+.gitignore пустой, так как грузил через github
 
 Подготовка данных
 1. Распакуй архив zen_dataset.tar.gz в папку hw2/zen_dataset/ рядом с experiment.ipynb. Внутри должны лежать файлы user_ratings.gz, item_meta.gz и item_counts.csv.
