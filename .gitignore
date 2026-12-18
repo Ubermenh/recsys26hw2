@@ -1,1 +1,16 @@
+zen_dataset/
+data/
+catboost_info/
+*.gz
+*.tar.gz
+*.csv
+*.parquet
+*.pt
+*.cbm
+*.npy
+*.pdf
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
 
